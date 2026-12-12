@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fbf8f2" />
+  <meta name="description" content="Lumai Ghar — handpicked private holiday homes across India. Book direct with a local concierge." />
+  <title>Lumai Ghar — Private homes, thoughtfully hosted</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">
+    <span>Handpicked private stays across India</span>
+    <a href="#concierge">Talk to our concierge <span aria-hidden="true">→</span></a>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#" aria-label="Lumai Ghar home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M7 25V13.5L16 6l9 7.5V25" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 25v-6.5a3.5 3.5 0 0 1 7 0V25" stroke="currentColor" stroke-width="1.7"/><path d="M4 25h24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-word">lumai<span>ghar</span></span>
+    </a>
+
+    <nav class="site-nav" id="siteNav" aria-label="Primary">
+      <a href="#stays">Stays</a>
+      <a href="#why">Why Lumai Ghar</a>
+      <a href="#concierge">Concierge</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="#concierge">Plan a stay</a>
+      <a class="btn btn-dark btn-sm" href="#stays">Check availability</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav-scrim" id="navScrim" hidden></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Private holiday homes across India</p>
+        <h1>Private homes,<br /><em>thoughtfully hosted.</em></h1>
+        <p class="hero-lede">A considered collection of villas and private homes across India. Book direct, check availability instantly, and arrive to a warm welcome.</p>
+        <div class="hero-proof">
+          <div class="avatar-stack" aria-hidden="true">
+            <span>AR</span><span>MK</span><span>PS</span><span>+</span>
+          </div>
+          <div>
+            <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+            <p>4.9/5 from 180+ stays</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="hero-image">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85" alt="Sunlit living room opening on to a private garden" fetchpriority="high" />
+        </figure>
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span class="micro-label">Featured stay</span>
+            <span class="rating"><span aria-hidden="true">★</span> 4.93</span>
+          </div>
+          <p class="hero-card-name">Villa Azul</p>
+          <p class="hero-card-meta">Vagator, Goa · 4 bedrooms · Pool</p>
+          <a href="#stays" class="text-link">View stay <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-wrap" aria-label="Find a stay">
+      <form class="search-panel" id="searchForm">
+        <div class="search-heading">
+          <div>
+            <p class="micro-label">Book with confidence</p>
+            <h2>Find your next stay</h2>
+          </div>
+          <p class="search-note">Direct booking. No platform fees.</p>
+        </div>
+        <div class="search-fields">
+          <label class="field">
+            <span class="field-label">Destination</span>
+            <span class="field-control">
+              <svg class="field-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 18s6-5.1 6-10a6 6 0 1 0-12 0c0 4.9 6 10 6 10Z" stroke="currentColor" stroke-width="1.4"/><circle cx="10" cy="8" r="2.2" stroke="currentColor" stroke-width="1.4"/></svg>
+              <select id="searchDestination" name="destination" aria-label="Destination">
+                <option value="All">All destinations</option>
+                <option>Goa</option><option>Alibaug</option><option>Lonavala</option><option>Udaipur</option><option>Coorg</option>
+              </select>
+            </span>
+          </label>
+          <label class="field">
+            <span class="field-label">Check-in</span>
+            <span class="field-control">
+              <svg class="field-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M6.5 2.8v3.4M13.5 2.8v3.4M3 8.5h14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <input type="date" id="searchCheckIn" name="checkIn" aria-label="Check-in date" required />
+            </span>
+          </label>
+          <label class="field">
+            <span class="field-label">Check-out</span>
+            <span class="field-control">
+              <svg class="field-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M6.5 2.8v3.4M13.5 2.8v3.4M3 8.5h14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <input type="date" id="searchCheckOut" name="checkOut" aria-label="Check-out date" required />
+            </span>
+          </label>
+          <label class="field">
+            <span class="field-label">Guests</span>
+            <span class="field-control">
+              <svg class="field-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="7.6" cy="7" r="2.5" stroke="currentColor" stroke-width="1.4"/><path d="M3.5 16c.4-2.7 2-4.2 4.1-4.2s3.7 1.5 4.1 4.2M13.5 5.1a2.4 2.4 0 0 1 0 4.7M14.6 12c1.4.5 2.2 1.8 2.5 3.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <select id="searchGuests" name="guests" aria-label="Number of guests">
+                <option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="7">7 guests</option><option value="8">8 guests</option><option value="9">9 guests</option><option value="10">10 guests</option>
+              </select>
+            </span>
+          </label>
+          <label class="field">
+            <span class="field-label">Home type</span>
+            <span class="field-control">
+              <svg class="field-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 9.5 10 3l7 6.5V17H3V9.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M8 17v-4.5h4V17" stroke="currentColor" stroke-width="1.4"/></svg>
+              <select id="searchType" name="type" aria-label="Home type">
+                <option value="All">Any home</option><option value="2 BHK">2 BHK</option><option value="3 BHK">3 BHK</option><option value="Villas">Villas &amp; 4 BHK</option>
+              </select>
+            </span>
+          </label>
+          <button class="btn btn-primary search-btn" type="submit">
+            Check availability
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="search-foot">
+          <span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8 3 3 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Free cancellation up to 48 hours</span>
+          <span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8 3 3 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Best rate, booked direct</span>
+          <span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8 3 3 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> WhatsApp confirmation instantly</span>
+        </div>
+      </form>
+    </section>
+
+    <section class="trust-row" aria-label="Why book with Lumai Ghar">
+      <div><strong>6</strong><span>Handpicked homes</span></div>
+      <div><strong>4.9<span>/5</span></strong><span>Average guest rating</span></div>
+      <div><strong>180<span>+</span></strong><span>Stays hosted</span></div>
+      <div><strong>24<span>/7</span></strong><span>Local concierge</span></div>
+    </section>
+
+    <section class="stays-section" id="stays">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> The collection</p>
+          <h2>Handpicked private stays.</h2>
+        </div>
+        <p class="section-intro">A considered collection of homes across India. Every property is visited and personally hosted by our team, so what you see is what you get.</p>
+      </div>
+
+      <div class="stays-toolbar">
+        <div class="filter-chips" role="group" aria-label="Filter homes">
+          <button class="chip active" data-type="All" type="button">All homes</button>
+          <button class="chip" data-type="2 BHK" type="button">2 BHK</button>
+          <button class="chip" data-type="3 BHK" type="button">3 BHK</button>
+          <button class="chip" data-type="Villas" type="button">Villas &amp; 4 BHK</button>
+        </div>
+        <p class="results-summary" id="resultsSummary">Showing all homes</p>
+      </div>
+
+      <div class="property-grid" id="propertyGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <p class="micro-label">Nothing quite matched</p>
+        <h3>No stays match these filters.</h3>
+        <p>Try different dates, a different home size, or tell our concierge what you have in mind.</p>
+        <a class="btn btn-outline" href="#concierge">Ask the concierge</a>
+      </div>
+    </section>
+
+    <section class="why-section" id="why">
+      <div class="why-visual">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="A calm, considered interior with natural materials" loading="lazy" />
+        <div class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>“It felt like staying at a friend's beautiful home — except everything was taken care of.”</p>
+          <span>Ananya R. · Casa Sol, Goa</span>
+        </div>
+      </div>
+      <div class="why-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The Lumai Ghar standard</p>
+        <h2>Hotel standards.<br /><em>Home comfort.</em></h2>
+        <p class="why-lede">We manage a small number of homes so every detail is looked after. Book directly with the people who know the house, the neighbourhood and the best local recommendations.</p>
+        <div class="feature-list">
+          <div class="feature">
+            <span class="feature-num">01</span>
+            <div><h3>Personally visited</h3><p>Every stay is inspected by us — from the water pressure to the afternoon light.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-num">02</span>
+            <div><h3>One local point of contact</h3><p>A real person on WhatsApp before, during and after your stay. Not a ticket queue.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-num">03</span>
+            <div><h3>Transparent, direct pricing</h3><p>No platform markups or surprise charges. What you see is what you pay.</p></div>
+          </div>
+        </div>
+        <a href="#concierge" class="text-link text-link-lg">Meet your concierge <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="how-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> How it works</p>
+          <h2>Simple from search to stay.</h2>
+        </div>
+        <p>Live availability, transparent pricing and a secure checkout. Your booking confirmation reaches you and the host on WhatsApp.</p>
+      </div>
+      <div class="how-grid">
+        <div class="how-item">
+          <span>01</span>
+          <h3>Choose your home</h3>
+          <p>Filter by destination, dates, guest count and preferred home type.</p>
+        </div>
+        <div class="how-item">
+          <span>02</span>
+          <h3>Check availability</h3>
+          <p>See live availability, the full price breakdown and optional extras before you book.</p>
+        </div>
+        <div class="how-item">
+          <span>03</span>
+          <h3>Pay &amp; arrive</h3>
+          <p>Complete payment securely and receive your confirmation and host details instantly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="concierge-section" id="concierge">
+      <div class="concierge-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Your local concierge</p>
+        <h2>Plan your stay<br />with our team.</h2>
+        <p>Need a chef, an airport transfer or a home that suits a group? Share the outline and our concierge will help you plan it.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span>WhatsApp</span>
+            <a id="conciergeWhatsApp" href="#" target="_blank" rel="noopener"><span id="conciergePhone">+91 99999 99999</span></a>
+          </div>
+          <div class="contact-item">
+            <span>Email</span>
+            <a href="mailto:hello@lumaighar.in">hello@lumaighar.in</a>
+          </div>
+          <div class="contact-item">
+            <span>Hours</span>
+            <p>9am–9pm IST, every day</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="inquiry-card" id="inquiryForm">
+        <div id="inquiryFormInner">
+          <div class="inquiry-head">
+            <h3>Start a conversation</h3>
+            <p>No forms lost in an inbox. This comes straight to our team on WhatsApp.</p>
+          </div>
+          <div class="form-grid">
+            <label class="input-group"><span>Your name</span><input type="text" name="name" placeholder="Aditi Sharma" autocomplete="name" required /></label>
+            <label class="input-group"><span>Mobile number</span><input type="tel" name="phone" placeholder="98765 43210" inputmode="numeric" autocomplete="tel" required /></label>
+            <label class="input-group full"><span>Email <em>optional</em></span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" /></label>
+            <label class="input-group full"><span>Travel dates <em>optional</em></span><input type="text" name="dates" placeholder="e.g. 18–21 Feb · 4 guests" /></label>
+            <label class="input-group full"><span>What do you have in mind?</span><textarea name="message" rows="3" placeholder="A long weekend with friends, somewhere green and quiet…" required></textarea></label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send inquiry <span aria-hidden="true">→</span></button>
+          <p class="form-fineprint">By sending this, you agree to be contacted on WhatsApp. No spam, ever.</p>
+          <p class="form-error" id="inquiryError" role="alert" hidden></p>
+        </div>
+        <div class="inquiry-success" id="inquirySuccess" hidden>
+          <span class="success-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1.5"/><path d="m15 24.5 6 6 12-13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Inquiry received.</h3>
+          <p id="inquirySuccessText">Your inquiry is with our team. Continue on WhatsApp for a faster reply.</p>
+          <a class="btn btn-dark" id="inquiryWhatsApp" href="#" target="_blank" rel="noopener">Continue on WhatsApp <span aria-hidden="true">↗</span></a>
+          <button class="text-button" id="sendAnotherInquiry" type="button">Send another inquiry</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#" aria-label="Lumai Ghar home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M7 25V13.5L16 6l9 7.5V25" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 25v-6.5a3.5 3.5 0 0 1 7 0V25" stroke="currentColor" stroke-width="1.7"/><path d="M4 25h24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-word">lumai<span>ghar</span></span>
+      </a>
+      <p>Private homes, thoughtfully hosted.<br />Goa · Alibaug · Lonavala · Udaipur · Coorg</p>
+      <a class="text-link light" href="#stays">Find your stay <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-label">Explore</p>
+        <a href="#stays">All homes</a><a href="#why">Why Lumai Ghar</a><a href="#concierge">Concierge</a>
+      </div>
+      <div>
+        <p class="footer-label">Stay with us</p>
+        <a href="#concierge">Group stays</a><a href="#concierge">Longer stays</a><a href="#concierge">Host a home</a>
+      </div>
+      <div>
+        <p class="footer-label">Reach us</p>
+        <a id="footerWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:hello@lumaighar.in">hello@lumaighar.in</a><span>9am–9pm IST, every day</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Lumai Ghar. All rights reserved.</span>
+      <span>Demo experience · Payments in test mode</span>
+      <span>Direct booking · Secure payments</span>
+    </div>
+  </footer>
+
+  <a class="floating-wa" id="floatingWhatsApp" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.9a8.2 8.2 0 0 1-12.1 7.2L3.7 20.3l1.2-4.3A8.2 8.2 0 1 1 20.2 11.9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 8.6c.3-.5.7-.5 1-.2l.8 1.5c.1.3.1.5-.1.7l-.5.6c.7 1.2 1.6 2 2.8 2.6l.6-.6c.2-.2.4-.2.7-.1l1.5.8c.3.3.3.7-.1 1.1-.6.6-1.4 1-2.3.8-2.6-.5-5-2.9-5.4-5.5-.1-.6.2-1.3.9-1.7Z" fill="currentColor"/></svg>
+    <span>WhatsApp us</span>
+  </a>
+
+  <!-- Booking flow -->
+  <div class="modal-layer" id="bookingModal" hidden>
+    <div class="modal-backdrop" data-close-booking></div>
+    <div class="booking-dialog" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" tabindex="-1">
+      <button class="modal-close" type="button" data-close-booking aria-label="Close booking">
+        <svg viewBox="0 0 20 20" fill="none"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+
+      <div class="booking-layout">
+        <aside class="booking-home" id="bookingHome"></aside>
+
+        <div class="booking-main">
+          <div class="booking-steps" id="bookingSteps">
+            <span class="step active" data-step="1"><b>1</b><span>Your stay</span></span>
+            <i></i>
+            <span class="step" data-step="2"><b>2</b><span>Payment</span></span>
+            <i></i>
+            <span class="step" data-step="3"><b>3</b><span>Confirmed</span></span>
+          </div>
+
+          <div class="booking-step" id="bookingStep1">
+            <div class="step-heading">
+              <p class="micro-label">Booking details</p>
+              <h2 id="bookingTitle">Complete your booking.</h2>
+              <p>Pick your dates. We'll check availability in real time.</p>
+            </div>
+
+            <div class="booking-dates">
+              <label class="input-group"><span>Check-in</span><input type="date" id="bookCheckIn" required /></label>
+              <label class="input-group"><span>Check-out</span><input type="date" id="bookCheckOut" required /></label>
+              <div class="input-group guest-field">
+                <span>Guests</span>
+                <div class="guest-stepper">
+                  <button type="button" id="guestMinus" aria-label="Decrease guests">−</button>
+                  <strong id="guestCount">2</strong>
+                  <button type="button" id="guestPlus" aria-label="Increase guests">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="availability-banner checking" id="availabilityBanner">
+              <span class="availability-dot"></span>
+              <p>Checking the calendar…</p>
+            </div>
+
+            <fieldset class="addons">
+              <legend>Optional extras <span>add to your stay</span></legend>
+              <label class="addon">
+                <input type="checkbox" name="airportPickup" />
+                <span class="addon-check" aria-hidden="true"></span>
+                <span class="addon-copy"><strong>Airport pickup</strong><small>Private car, one way</small></span>
+                <span class="addon-price">₹1,500</span>
+              </label>
+              <label class="addon">
+                <input type="checkbox" name="breakfast" />
+                <span class="addon-check" aria-hidden="true"></span>
+                <span class="addon-copy"><strong>Daily breakfast</strong><small>Fresh, local, in-house</small></span>
+                <span class="addon-price">₹450 <em>/ guest / day</em></span>
+              </label>
+              <label class="addon">
+                <input type="checkbox" name="earlyCheckin" />
+                <span class="addon-check" aria-hidden="true"></span>
+                <span class="addon-copy"><strong>Early check-in</strong><small>Arrive from 10am, subject to availability</small></span>
+                <span class="addon-price">₹750</span>
+              </label>
+            </fieldset>
+
+            <div class="price-summary" id="priceSummary"></div>
+
+            <div class="guest-details">
+              <h3>Guest details</h3>
+              <div class="form-grid two">
+                <label class="input-group"><span>Full name</span><input type="text" id="guestName" placeholder="Aditi Sharma" autocomplete="name" required /></label>
+                <label class="input-group"><span>Mobile / WhatsApp</span><input type="tel" id="guestPhone" placeholder="98765 43210" inputmode="numeric" autocomplete="tel" required /></label>
+                <label class="input-group full"><span>Email</span><input type="email" id="guestEmail" placeholder="you@example.com" autocomplete="email" required /></label>
+                <label class="input-group full"><span>Anything we should know? <em>optional</em></span><textarea id="guestNotes" rows="2" placeholder="Anniversary, dietary preferences, arrival time…" maxlength="500"></textarea></label>
+              </div>
+            </div>
+
+            <div class="step-actions">
+              <p class="secure-note">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" stroke="currentColor" stroke-width="1.3"/></svg>
+                Secure checkout · No payment taken yet
+              </p>
+              <button class="btn btn-primary" type="button" id="continueToPayment">Continue to payment <span aria-hidden="true">→</span></button>
+              <p class="inline-error" id="bookingError" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <div class="booking-step" id="bookingStep2" hidden>
+            <button class="back-link" type="button" id="backToStay">← Back to stay details</button>
+            <div class="step-heading">
+              <p class="micro-label">Final step</p>
+              <h2>Secure your stay.</h2>
+              <p>Your dates are held while you complete payment.</p>
+            </div>
+            <div class="pay-card">
+              <div class="pay-card-head">
+                <span>Amount due today</span>
+                <strong id="payAmount">₹0</strong>
+              </div>
+              <div class="pay-breakdown" id="payBreakdown"></div>
+            </div>
+            <div class="payment-methods" role="group" aria-label="Payment method">
+              <p class="payment-method-label">Pay with</p>
+              <label class="method active">
+                <input type="radio" name="paymentMethod" value="upi" checked />
+                <span class="method-icon">UPI</span>
+                <span><strong>UPI</strong><small>Google Pay, PhonePe, Paytm</small></span>
+              </label>
+              <label class="method">
+                <input type="radio" name="paymentMethod" value="card" />
+                <span class="method-icon card-icon" aria-hidden="true">▰</span>
+                <span><strong>Card</strong><small>Visa, Mastercard, RuPay</small></span>
+              </label>
+            </div>
+            <div class="demo-payment-note" id="demoPaymentNote">
+              <strong>Test mode</strong>
+              <span>Demo Razorpay checkout is active. No real money will be charged and no Razorpay account is required.</span>
+            </div>
+            <div class="step-actions">
+              <p class="secure-note">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" stroke="currentColor" stroke-width="1.3"/></svg>
+                256-bit encrypted · Powered by Razorpay
+              </p>
+              <button class="btn btn-primary" type="button" id="payNow">Pay <span id="payButtonAmount">₹0</span> securely <span aria-hidden="true">→</span></button>
+              <p class="inline-error" id="paymentError" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <div class="booking-step confirmation-step" id="bookingStep3" hidden>
+            <div id="confirmationPanel"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Razorpay checkout -->
+  <div class="modal-layer payment-layer" id="paymentModal" hidden>
+    <div class="modal-backdrop" data-close-payment></div>
+    <div class="payment-dialog" role="dialog" aria-modal="true" aria-labelledby="paymentTitle" tabindex="-1">
+      <div class="payment-topbar">
+        <div class="payment-brand"><span class="payment-logo">L</span><span>Lumai Ghar</span></div>
+        <span class="test-badge">TEST MODE</span>
+        <button class="modal-close small" type="button" data-close-payment aria-label="Close payment">
+          <svg viewBox="0 0 20 20" fill="none"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="payment-body">
+        <p class="payment-merchant">Paying <strong>Lumai Ghar</strong><span id="paymentOrderRef">Order</span></p>
+        <p class="payment-amount" id="paymentAmount">₹0</p>
+        <div class="payment-tabs">
+          <span class="active">UPI</span><span>Card</span><span>Netbanking</span>
+        </div>
+        <div class="demo-upi">
+          <div class="upi-apps" aria-hidden="true"><span>GPay</span><span>PhonePe</span><span>Paytm</span></div>
+          <label class="input-group"><span>UPI ID</span><input type="text" id="demoUpi" value="demo@razorpay" readonly /></label>
+          <p>This is a simulated Razorpay checkout. Click pay to complete the demo booking.</p>
+        </div>
+        <button class="btn btn-razorpay" type="button" id="confirmDemoPay">
+          <span class="pay-label">Pay <span id="demoPayAmount">₹0</span></span>
+          <span class="pay-loader" aria-hidden="true"></span>
+        </button>
+        <button class="fail-link" type="button" id="simulateFailure">Simulate a failed payment</button>
+        <p class="payment-footer">Secured by Razorpay · Demo environment</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
