@@ -34,6 +34,14 @@ async function api(url, options = {}) {
   return data;
 }
 
+// Static preview fallback: on GitHub Pages there is no Node server, so we load a
+// snapshot of the catalogue (docs/demo-api.json) to keep the showcase populated.
+let demoBundle = null;
+async function demoData() {
+  if (!demoBundle) demoBundle = await fetch("demo-api.json").then((response) => response.json());
+  return demoBundle;
+}
+
 function toast(message, type = "") {
   const node = document.createElement("div");
   node.className = `toast ${type}`.trim();
@@ -79,12 +87,18 @@ function whatsappLinks() {
 async function loadConfig() {
   try {
     state.config = await api("/api/config");
-    whatsappLinks();
-    if (!state.config.demoPayment) {
-      $("demoPaymentNote").innerHTML = `<strong>Razorpay secure checkout</strong><span>You'll be redirected to Razorpay to complete payment securely.</span>`;
-    }
   } catch (error) {
-    console.error(error);
+    try {
+      state.config = (await demoData()).config;
+      state.staticDemo = true;
+    } catch (fallbackError) {
+      console.error(fallbackError);
+    }
+  }
+  if (!state.config) return;
+  whatsappLinks();
+  if (!state.config.demoPayment) {
+    $("demoPaymentNote").innerHTML = `<strong>Razorpay secure checkout</strong><span>You'll be redirected to Razorpay to complete payment securely.</span>`;
   }
 }
 
@@ -131,9 +145,17 @@ async function fetchStays() {
     state.properties = list;
     renderProperties();
   } catch (error) {
-    $("propertyGrid").innerHTML = "";
-    $("emptyState").hidden = false;
-    toast(error.message, "error");
+    try {
+      state.staticDemo = true;
+      let list = (await demoData()).properties;
+      if (state.filters.destination !== "All") list = list.filter((property) => property.region === state.filters.destination);
+      state.properties = list;
+      renderProperties();
+    } catch (fallbackError) {
+      $("propertyGrid").innerHTML = "";
+      $("emptyState").hidden = false;
+      toast(error.message, "error");
+    }
   }
 }
 
@@ -370,8 +392,11 @@ async function refreshAvailability() {
     }
   } catch (error) {
     if (requestId !== availabilitySeq) return;
+    const message = state.staticDemo
+      ? "Live availability runs on the full site. This preview shows the complete UI."
+      : error.message;
     banner.className = "availability-banner unavailable";
-    banner.innerHTML = `<span class="availability-dot"></span><p>${escapeHtml(error.message)}</p>`;
+    banner.innerHTML = `<span class="availability-dot"></span><p>${escapeHtml(message)}</p>`;
     $("continueToPayment").disabled = true;
   }
 }

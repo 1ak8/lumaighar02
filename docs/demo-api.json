@@ -1,0 +1,269 @@
+{
+    "config":  {
+                   "brand":  "Lumai Ghar",
+                   "demoPayment":  true,
+                   "razorpayKeyId":  null,
+                   "hostWhatsApp":  "919999999999",
+                   "minDate":  "2026-12-13"
+               },
+    "properties":  [
+                       {
+                           "id":  "casa-sol",
+                           "name":  "Casa Sol",
+                           "location":  "Assagao, Goa",
+                           "region":  "Goa",
+                           "type":  "3 BHK",
+                           "bedrooms":  3,
+                           "bathrooms":  3,
+                           "maxGuests":  6,
+                           "basePrice":  12500,
+                           "cleaningFee":  1200,
+                           "rating":  4.96,
+                           "reviews":  38,
+                           "badge":  "Guest favourite",
+                           "image":  "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+                           "description":  "A sun-washed Portuguese villa with a private pool, shaded veranda and slow, barefoot mornings in Assagao.",
+                           "amenities":  [
+                                             "Private pool",
+                                             "Breakfast included",
+                                             "Wi-Fi",
+                                             "Air conditioning",
+                                             "Caretaker"
+                                         ],
+                           "availability":  {
+                                                "available":  false,
+                                                "reason":  "Those dates are already taken. Try a different window."
+                                            },
+                           "sampleQuote":  {
+                                               "nights":  3,
+                                               "nightlyRate":  12500,
+                                               "weekendTotal":  3750,
+                                               "roomTotal":  37500,
+                                               "cleaningFee":  1200,
+                                               "addonLines":  [
+
+                                                              ],
+                                               "addonsTotal":  0,
+                                               "serviceFee":  2063,
+                                               "taxes":  5342,
+                                               "total":  49855,
+                                               "currency":  "INR"
+                                           }
+                       },
+                       {
+                           "id":  "mango-house",
+                           "name":  "The Mango House",
+                           "location":  "Alibaug, Maharashtra",
+                           "region":  "Alibaug",
+                           "type":  "Villa",
+                           "bedrooms":  4,
+                           "bathrooms":  4,
+                           "maxGuests":  10,
+                           "basePrice":  18900,
+                           "cleaningFee":  1800,
+                           "rating":  4.91,
+                           "reviews":  26,
+                           "badge":  "Great for groups",
+                           "image":  "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+                           "description":  "An old family home reimagined for long lunches, pool afternoons and weekends that run on no clock at all.",
+                           "amenities":  [
+                                             "Private pool",
+                                             "Chef on call",
+                                             "Wi-Fi",
+                                             "Garden",
+                                             "Pet friendly"
+                                         ],
+                           "availability":  {
+                                                "available":  true,
+                                                "reason":  "Available for your dates"
+                                            },
+                           "sampleQuote":  {
+                                               "nights":  3,
+                                               "nightlyRate":  18900,
+                                               "weekendTotal":  5670,
+                                               "roomTotal":  56700,
+                                               "cleaningFee":  1800,
+                                               "addonLines":  [
+
+                                                              ],
+                                               "addonsTotal":  0,
+                                               "serviceFee":  3119,
+                                               "taxes":  8075,
+                                               "total":  75364,
+                                               "currency":  "INR"
+                                           }
+                       },
+                       {
+                           "id":  "mist-and-pine",
+                           "name":  "Mist \u0026 Pine",
+                           "location":  "Lonavala, Maharashtra",
+                           "region":  "Lonavala",
+                           "type":  "2 BHK",
+                           "bedrooms":  2,
+                           "bathrooms":  2,
+                           "maxGuests":  4,
+                           "basePrice":  7400,
+                           "cleaningFee":  800,
+                           "rating":  4.88,
+                           "reviews":  44,
+                           "badge":  "Mountain view",
+                           "image":  "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+                           "description":  "A quiet two-bedroom cottage wrapped in monsoonal green, with a fireplace, a reading nook and valley views.",
+                           "amenities":  [
+                                             "Valley view",
+                                             "Fireplace",
+                                             "Wi-Fi",
+                                             "Breakfast hamper",
+                                             "Bonfire"
+                                         ],
+                           "availability":  {
+                                                "available":  true,
+                                                "reason":  "Available for your dates"
+                                            },
+                           "sampleQuote":  {
+                                               "nights":  3,
+                                               "nightlyRate":  7400,
+                                               "weekendTotal":  2220,
+                                               "roomTotal":  22200,
+                                               "cleaningFee":  800,
+                                               "addonLines":  [
+
+                                                              ],
+                                               "addonsTotal":  0,
+                                               "serviceFee":  1221,
+                                               "taxes":  3173,
+                                               "total":  29614,
+                                               "currency":  "INR"
+                                           }
+                       },
+                       {
+                           "id":  "lakeview-haveli",
+                           "name":  "Lakeview Haveli",
+                           "location":  "Udaipur, Rajasthan",
+                           "region":  "Udaipur",
+                           "type":  "3 BHK",
+                           "bedrooms":  3,
+                           "bathrooms":  3,
+                           "maxGuests":  6,
+                           "basePrice":  15200,
+                           "cleaningFee":  1400,
+                           "rating":  4.94,
+                           "reviews":  31,
+                           "badge":  "Heritage hideaway",
+                           "image":  "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+                           "description":  "Arched doorways, hand-painted ceilings and a rooftop made for sundowners above the old city.",
+                           "amenities":  [
+                                             "Rooftop terrace",
+                                             "Lake view",
+                                             "Wi-Fi",
+                                             "Breakfast included",
+                                             "Concierge"
+                                         ],
+                           "availability":  {
+                                                "available":  true,
+                                                "reason":  "Available for your dates"
+                                            },
+                           "sampleQuote":  {
+                                               "nights":  3,
+                                               "nightlyRate":  15200,
+                                               "weekendTotal":  4560,
+                                               "roomTotal":  45600,
+                                               "cleaningFee":  1400,
+                                               "addonLines":  [
+
+                                                              ],
+                                               "addonsTotal":  0,
+                                               "serviceFee":  2508,
+                                               "taxes":  6488,
+                                               "total":  60556,
+                                               "currency":  "INR"
+                                           }
+                       },
+                       {
+                           "id":  "coffee-estate",
+                           "name":  "The Coffee Estate",
+                           "location":  "Madikeri, Coorg",
+                           "region":  "Coorg",
+                           "type":  "2 BHK",
+                           "bedrooms":  2,
+                           "bathrooms":  2,
+                           "maxGuests":  4,
+                           "basePrice":  8600,
+                           "cleaningFee":  900,
+                           "rating":  4.89,
+                           "reviews":  19,
+                           "badge":  "Off-grid escape",
+                           "image":  "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+                           "description":  "Wake up to birdsong in a plantation cottage surrounded by coffee, cardamom and rolling hills.",
+                           "amenities":  [
+                                             "Plantation walk",
+                                             "Home-cooked meals",
+                                             "Wi-Fi",
+                                             "Fireplace",
+                                             "Nature guide"
+                                         ],
+                           "availability":  {
+                                                "available":  true,
+                                                "reason":  "Available for your dates"
+                                            },
+                           "sampleQuote":  {
+                                               "nights":  3,
+                                               "nightlyRate":  8600,
+                                               "weekendTotal":  2580,
+                                               "roomTotal":  25800,
+                                               "cleaningFee":  900,
+                                               "addonLines":  [
+
+                                                              ],
+                                               "addonsTotal":  0,
+                                               "serviceFee":  1419,
+                                               "taxes":  3684,
+                                               "total":  34383,
+                                               "currency":  "INR"
+                                           }
+                       },
+                       {
+                           "id":  "villa-azul",
+                           "name":  "Villa Azul",
+                           "location":  "Vagator, Goa",
+                           "region":  "Goa",
+                           "type":  "Villa",
+                           "bedrooms":  4,
+                           "bathrooms":  4,
+                           "maxGuests":  8,
+                           "basePrice":  16800,
+                           "cleaningFee":  1600,
+                           "rating":  4.93,
+                           "reviews":  22,
+                           "badge":  "Sea breeze",
+                           "image":  "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+                           "description":  "A whitewashed four-bedroom escape minutes from the beach, with a long pool and an even longer lunch table.",
+                           "amenities":  [
+                                             "Private pool",
+                                             "5 min to beach",
+                                             "Wi-Fi",
+                                             "Chef on call",
+                                             "Airport pickup"
+                                         ],
+                           "availability":  {
+                                                "available":  true,
+                                                "reason":  "Available for your dates"
+                                            },
+                           "sampleQuote":  {
+                                               "nights":  3,
+                                               "nightlyRate":  16800,
+                                               "weekendTotal":  5040,
+                                               "roomTotal":  50400,
+                                               "cleaningFee":  1600,
+                                               "addonLines":  [
+
+                                                              ],
+                                               "addonsTotal":  0,
+                                               "serviceFee":  2772,
+                                               "taxes":  7177,
+                                               "total":  66989,
+                                               "currency":  "INR"
+                                           }
+                       }
+                   ]
+}
